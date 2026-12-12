@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Neon Arcade",
+  "author": "GoBrowse",
+  "preview": "neon-arcade.png",
+  "file": "neon-arcade.gbtheme"
+ },
+ {
+  "name": "Deep Space",
+  "author": "GoBrowse",
+  "preview": "deep-space.png",
+  "file": "deep-space.gbtheme"
+ },
+ {
+  "name": "Lava Lamp",
+  "author": "GoBrowse",
+  "preview": "lava-lamp.png",
+  "file": "lava-lamp.gbtheme"
+ },
+ {
+  "name": "Ice Cave",
+  "author": "GoBrowse",
+  "preview": "ice-cave.png",
+  "file": "ice-cave.gbtheme"
+ }
+]
