@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.1",
-    "notes":  "Fixes the game hub not loading with GIF or large image wallpapers.",
-    "setup":  "https://github.com/alfieway69-tech/gobrowse/releases/download/v1.0.1/GoBrowse-Setup.exe",
-    "sha256":  "93b1b32acc449f72533179e22474be491b536f199ac53f7f26d9b0aa2c845a7e"
+    "version":  "1.0.2",
+    "notes":  "Cleaner game hub: just the clock, date and search, centered. New wallpaper size and zoom controls for picture and GIF wallpapers.",
+    "setup":  "https://github.com/alfieway69-tech/gobrowse/releases/download/v1.0.2/GoBrowse-Setup.exe",
+    "sha256":  "0f29636a75dfc17308c6493b15ffe821887ca13d5d34473a24e86f51d39b7584"
 }
