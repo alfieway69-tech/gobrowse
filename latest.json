@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.0",
-    "notes":  "Themes with animated wallpapers and community sharing, sound effects, Discord status, reopen closed tab (Ctrl+Shift+T), stronger ad blocker and auto-updates.",
-    "setup":  "https://github.com/alfieway69-tech/gobrowse/releases/download/v1.0.0/GoBrowse-Setup.exe",
-    "sha256":  "7b8173606c17b2f2d3b054287e0c9eaef9c7fff6b69461dcde20fa1f4998d078"
+    "version":  "1.0.1",
+    "notes":  "Fixes the game hub not loading with GIF or large image wallpapers.",
+    "setup":  "https://github.com/alfieway69-tech/gobrowse/releases/download/v1.0.1/GoBrowse-Setup.exe",
+    "sha256":  "93b1b32acc449f72533179e22474be491b536f199ac53f7f26d9b0aa2c845a7e"
 }
